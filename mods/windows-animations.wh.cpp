@@ -12349,7 +12349,9 @@ private:
     // BEGIN FIRE
     // Port of the fire effect of Burn My Windows with its default settings:
     // https://github.com/Schneegans/Burn-My-Windows/blob/main/resources/shaders/fire.frag
-    // Copyright Simon Schneegans <code@simonschneegans.de>, GPL-3.0-or-later.
+    // Copyright Simon Schneegans <code@simonschneegans.de>, used under MIT with
+    // the author's permission:
+    // https://github.com/Schneegans/Burn-My-Windows/pull/610
     // Simplex noise: Copyright 2013 Inigo Quilez, MIT,
     // https://www.shadertoy.com/view/Msf3WH
     // Hash function: Copyright 2014 David Hoskins, MIT,
